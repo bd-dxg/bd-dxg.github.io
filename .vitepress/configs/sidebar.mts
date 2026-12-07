@@ -157,6 +157,10 @@ export default {
     {
       text: '神奇的首页404事件',
       link: '/Lives/MysteriousHomepage404',
+    },
+    {
+      text: '我博客七成的流量，不是人',
+      link: '/Lives/FeedTrafficIllusion',
     }
   ],
   '/Tips/': [
