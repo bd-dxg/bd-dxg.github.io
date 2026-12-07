@@ -23,7 +23,6 @@
 - 🖼️ **视觉优化** - 首页背景图、版权提示功能
 - ⚡ **动画控制** - 覆盖系统"减少动画"设置，强制显示动画效果
 - 🛠️ **Sidebar 自动化** - 自动生成侧边栏配置，减少手动维护
-- 📡 **RSS 订阅** - 通过 vitepress-plugin-rss 提供 RSS 订阅功能
 - 🎨 **图标分组** - 通过 vitepress-plugin-group-icons 支持代码块图标分组展示
 
 ## 🎯 技术栈
@@ -35,7 +34,7 @@
 - **动画**: Rough Notation (CDN 引入)
 - **部署**: GitHub Actions + SSH 部署到自用服务器
 - **工具**: vite-plus (格式化) + TypeScript
-- **插件**: vitepress-plugin-rss、vitepress-plugin-group-icons
+- **插件**: vitepress-plugin-group-icons
 
 ## 🏗️ 项目结构
 
