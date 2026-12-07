@@ -33,7 +33,7 @@
 - **评论**: Gitalk (CDN 引入)
 - **动画**: Rough Notation (CDN 引入)
 - **部署**: GitHub Actions + SSH 部署到自用服务器
-- **工具**: vite-plus (格式化) + TypeScript
+- **工具**: TypeScript
 - **插件**: vitepress-plugin-group-icons
 
 ## 🏗️ 项目结构
