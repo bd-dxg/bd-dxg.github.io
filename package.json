@@ -10,8 +10,6 @@
     "dev": "vitepress dev",
     "build": "vitepress build",
     "preview": "vitepress preview",
-    "fmt": "vp fmt",
-    "fmt:check": "vp fmt --check",
     "sidebar": "node scripts/generate-sidebar.js",
     "sidebar:watch": "node scripts/watch-sidebar.js",
     "sidebar:test": "node scripts/test-sidebar.js"
@@ -19,8 +17,8 @@
   "devDependencies": {
     "@types/node": "^24.13.3",
     "typescript": "^5.9.3",
-    "vite": "^8.2.1",
-    "vitepress": "2.0.0-alpha.18",
+    "vite": "^8.4.1",
+    "vitepress": "2.0.0-alpha.21",
     "vitepress-plugin-group-icons": "^1.7.6",
     "vue": "^3.5.41"
   }
