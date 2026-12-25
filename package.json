@@ -10,9 +10,6 @@
     "dev": "vitepress dev",
     "build": "vitepress build",
     "preview": "vitepress preview",
-    "sidebar": "node scripts/generate-sidebar.js",
-    "sidebar:watch": "node scripts/watch-sidebar.js",
-    "sidebar:test": "node scripts/test-sidebar.js"
   },
   "devDependencies": {
     "@types/node": "^24.13.3",
