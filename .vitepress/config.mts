@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+
 import { markdown, nav, sidebar, search, footer, vite, head } from './configs/index.mts'
 
 export default defineConfig({

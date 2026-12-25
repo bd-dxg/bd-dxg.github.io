@@ -14,8 +14,9 @@ const loadGitalk = () => {
   }
   return null
 }
-import { onMounted, onUnmounted, watch } from 'vue'
 import { useRoute } from 'vitepress'
+import { onMounted, onUnmounted, watch } from 'vue'
+
 import { gitalkConfig, generatePageId, getPageTitle, generateBody } from './config'
 
 const route = useRoute()

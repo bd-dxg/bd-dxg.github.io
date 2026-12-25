@@ -49,13 +49,13 @@ jobs:
           # 私钥
           SSH_PRIVATE_KEY: ${{ secrets.PRIVATE_KEY }}
           # SCP参数
-          ARGS: "-avzrc --delete"
+          ARGS: '-avzrc --delete'
           # 源目录（末尾的斜杠表示复制目录内容而非目录本身）
-          SOURCE: ".vitepress/dist/"
+          SOURCE: '.vitepress/dist/'
           # 服务器ip
           REMOTE_HOST: ${{ secrets.REMOTE_TXHOST }}
           # 用户
-          REMOTE_USER: "root"
+          REMOTE_USER: 'root'
           REMOTE_PORT: ${{ secrets.REMOTE_PORT }}
           # 目标地址
-          TARGET: "/opt/1panel/www/sites/bddxg.top/index"
+          TARGET: '/opt/1panel/www/sites/bddxg.top/index'
