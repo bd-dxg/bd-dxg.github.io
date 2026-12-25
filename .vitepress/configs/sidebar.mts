@@ -26,6 +26,11 @@ export default {
       text: '后端',
       collapsed: false,
       items: [
+        {
+          text: 'rust',
+          collapsed: false,
+          items: [{ text: 'RustInstall', link: '/InterviewQ/Backend/Rust/RustInstall' }],
+        },
       ],
     },
     {
