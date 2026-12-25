@@ -1,5 +1,5 @@
-import { groupIconVitePlugin } from 'vitepress-plugin-group-icons'
 import { type UserConfig } from 'vite'
+import { groupIconVitePlugin } from 'vitepress-plugin-group-icons'
 
 const vite: UserConfig = {
   plugins: [groupIconVitePlugin()],

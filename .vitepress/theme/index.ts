@@ -1,16 +1,18 @@
+import { useRoute } from 'vitepress'
+import DefaultTheme from 'vitepress/theme'
 // https://vitepress.dev/guide/custom-theme
 import { h } from 'vue'
-import type { Theme } from 'vitepress'
-import DefaultTheme from 'vitepress/theme'
-
 import { onMounted, watch, nextTick, onUnmounted } from 'vue'
-import { useRoute } from 'vitepress'
-import roughNotationPlugin from './rough-notation/rough-notation-plugin'
+
 import GitalkLayout from './gitalk/gitalkLayout.vue'
+import roughNotationPlugin from './rough-notation/rough-notation-plugin'
 import { initCopyListener, removeCopyListener } from './utils/copyWithCopyright'
+
+import type { Theme } from 'vitepress'
 
 import './style.css'
 import 'virtual:group-icons.css'
+
 import './custom.css'
 
 export default {
