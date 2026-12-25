@@ -26,14 +26,6 @@ export default {
       text: '后端',
       collapsed: false,
       items: [
-        {
-          text: "32位机器上的int64类型 <Badge type='tip' text='Golang' />",
-          link: '/InterviewQ/Backend/Go',
-        },
-        {
-          text: '关于 map 创建与性能优化的思考',
-          link: '/InterviewQ/Backend/GoMapMake',
-        },
       ],
     },
     {
